@@ -5,6 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>코드빌 이야기 - AI 윤리 픽셀 RPG</title>
 <meta name="description" content="픽셀 마을 코드빌에서 AI 도우미와 함께 AI 윤리를 배우는 초중고 공통 게임">
+<link id="fav" rel="icon" type="image/png">
+<script>
+addEventListener("DOMContentLoaded", () => {
+  if (typeof botS === "function" && typeof Z !== "undefined") {
+    const icon = botS(Z[0][2], "h", 1);
+    const c = document.createElement("canvas");
+    c.width = 32; c.height = 32;
+    const q = c.getContext("2d");
+    q.imageSmoothingEnabled = false;
+    q.fillStyle = "#1d1830";
+    q.fillRect(0, 0, 32, 32);
+    q.drawImage(icon, 0, 0, 32, 32);
+    document.getElementById("fav").href = c.toDataURL("image/png");
+  }
+});
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Galmuri11/Galmuri11.css">
 <style>
